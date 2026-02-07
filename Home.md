@@ -44,6 +44,8 @@ Universidad EAFIT
 
 ### 1. Main Page
 
+This is the main landing page. Although my name was initially displayed here, I decided to move it to a dedicated footer for a cleaner view. The footer now contains my name and copyright information, ensuring a consistent presence throughout the entire application."
+
 
 
 ![main1](https://github.com/user-attachments/assets/acf0a728-945b-424b-9f19-b0bb710e8bbe)

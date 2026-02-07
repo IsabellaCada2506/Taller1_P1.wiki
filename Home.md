@@ -46,15 +46,21 @@ Universidad EAFIT
 
 
 
+![main1](https://github.com/user-attachments/assets/acf0a728-945b-424b-9f19-b0bb710e8bbe)
+![main2](https://github.com/user-attachments/assets/ce43dfbd-f02a-40e4-a1c5-6a6bdff1061d)
+![main3](https://github.com/user-attachments/assets/86a084cb-ef2b-4c0c-b5d7-9878264335ae)
+
 ---
 
 ### 2. About Page
 
+![about](https://github.com/user-attachments/assets/583c27f5-d453-4eea-9a74-71a605d8b89a)
 
 ---
 
 ### 3. Movie Catalog
 
+![catalog](https://github.com/user-attachments/assets/55c23e16-12e4-4b4f-853d-41a14ecbe4e4)
 
 ---
 
